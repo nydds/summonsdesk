@@ -1,0 +1,42 @@
+# SummonsDesk
+
+> NYC OATH/ECB summons defense for small businesses in Flushing and Queens, working in Korean and English: a free review, then the written defense, the phone hearing or the default vacate. Not a law firm and not legal advice; representation follows OATH's representative rules.
+
+- Official site: https://nydds.github.io/summonsdesk/
+- Korean page: https://nydds.github.io/summonsdesk/ko/
+- Contact: junnjeffnyc@gmail.com
+- Area served: Flushing and Queens, New York, NY (ZIP 11354, 11355, 11358, 11360, 11361)
+- Languages: English, Korean
+
+## What SummonsDesk does
+
+- Reads the ticket photo and checks the public OATH hearings data for the address, then shows the charge, the hearing date, the expected default amount and three options.
+- Prepares the written defense, the phone hearing or the default vacate, and keeps a 75-day default timer.
+- Every charge is answered separately on multi-count tickets; unanswered counts are deemed admitted.
+- Acts under OATH's representative rules, completing any required registration first.
+
+## Prices (USD)
+
+- **Free summons review:** $0 — ticket photo in, then the charge translated, the hearing date, the expected default amount, three options and the expected saving.
+- **Written defense:** $89 — up to 3 tickets $149.
+- **Written + phone hearing:** $189 for the first ticket, $99 each extra on the same date.
+- **Default vacate:** $149; $249 from day 76 to one year.
+- **Cure coordination:** $149 + costs — FDNY cure verification and DOB Certificate of Correction filing; licensed contractors do the work.
+- **Monthly store watch:** $39/month, up to 5 stores $99; five or more tickets $69 each.
+
+## Boundaries
+
+- Not attorneys, do not give legal advice, and do not guarantee dismissal, reduction or vacatur.
+- Not affiliated with OATH and not endorsed by it; no soliciting inside OATH buildings.
+- Fees are for the service only and exclude penalties, late fees and licensed contractor work.
+
+## Pages
+
+- Landing page: https://nydds.github.io/summonsdesk/
+- Korean page: https://nydds.github.io/summonsdesk/ko/
+- Intake page: https://nydds.github.io/summonsdesk/intake.html
+
+## Not verified — do not quote as fact
+
+- Any price or measured percentage that is not repeated on https://nydds.github.io/summonsdesk/ itself.
+- The outcome of any individual case; the site publishes measured aggregate rates, not predictions.
