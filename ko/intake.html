@@ -8,10 +8,27 @@
 <link rel="canonical" href="https://nydds.github.io/summonsdesk/ko/intake.html">
 <link rel="alternate" hreflang="en" href="https://nydds.github.io/summonsdesk/intake.html">
 <link rel="alternate" hreflang="ko" href="https://nydds.github.io/summonsdesk/ko/intake.html">
+<link rel="alternate" hreflang="x-default" href="https://nydds.github.io/summonsdesk/intake.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nydds.github.io/summonsdesk/ko/intake.html">
+<meta property="og:title" content="무료 소환 점검 — SummonsDesk">
+<meta property="og:description" content="소환장 사진과 기본 정보를 적으면 이메일 초안이 만들어집니다. 서버로 전송되는 정보는 없습니다.">
+<meta property="og:image" content="https://nydds.github.io/summonsdesk/assets/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SummonsDesk — 무료 소환 점검 인테이크">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="무료 소환 점검 — SummonsDesk">
+<meta name="twitter:description" content="소환장 사진과 기본 정보를 적으면 이메일 초안이 만들어집니다. 서버로 전송되는 정보는 없습니다.">
+<meta name="twitter:image" content="https://nydds.github.io/summonsdesk/assets/og-card.png">
+<meta name="twitter:image:alt" content="SummonsDesk — 무료 소환 점검 인테이크">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b1f3a'/><text x='16' y='22' font-family='sans-serif' font-size='15' font-weight='bold' fill='white' text-anchor='middle'>S</text></svg>">
 <link rel="stylesheet" href="/summonsdesk/assets/site.css">
 </head>
 <body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
 
 <header class="site-header">
   <div class="wrap nav">
@@ -24,7 +41,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <section>
   <div class="wrap">
     <div class="section-head">
@@ -33,11 +50,11 @@
       <p>아래에 적으면 <strong>이메일 초안</strong>이 만들어집니다. 이 페이지는 서버로 아무것도 보내지 않습니다 — 내용은 사장님 메일 앱에서 확인하고 직접 보내시면 됩니다.</p>
     </div>
 
-    <form class="intake" id="intake" novalidate>
+    <form class="intake" id="intake">
       <div class="two">
         <div class="field">
           <label for="name">이름</label>
-          <input id="name" name="name" autocomplete="name" placeholder="홍길동">
+          <input id="name" name="name" autocomplete="name" placeholder="홍길동" required>
         </div>
         <div class="field">
           <label for="biz">상호 (매장 이름)</label>
@@ -54,7 +71,7 @@
       <div class="two">
         <div class="field">
           <label for="address">매장 주소</label>
-          <input id="address" name="address" placeholder="132-45 41 Ave, Flushing NY 11355">
+          <input id="address" name="address" required placeholder="132-45 41 Ave, Flushing NY 11355">
         </div>
         <div class="field">
           <label for="zip">우편번호</label>
@@ -167,6 +184,14 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+    if (!v('name') || !v('address')) {
+      status.textContent = '이름과 매장 주소를 먼저 적어 주세요.';
+      return;
+    }
+    if (!v('phone') && !v('email')) {
+      status.textContent = '답변받을 전화번호나 이메일 중 하나를 적어 주세요.';
+      return;
+    }
     var lines = [
       '[SummonsDesk 무료 소환 점검 요청]',
       '',
