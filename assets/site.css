@@ -167,7 +167,7 @@ form.intake{display:grid;gap:14px;max-width:640px}
 /* footer */
 footer{background:#0b1220;color:#a9b6c6;padding:40px 0 28px;margin-top:20px}
 footer a{color:#dbe7f1}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
 footer h4{color:#fff;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}
 footer ul{list-style:none;padding:0;margin:0;font-size:.86rem}
 footer li{margin:.35em 0}
@@ -181,7 +181,10 @@ footer li{margin:.35em 0}
   .foot-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
-  .nav-links a:not(.lang){display:none}
+  /* Keep the two jump links a phone visitor actually uses; the rest of the nav is
+     reachable from the page itself, but hiding every link left no way to jump to
+     the price from the top of the page. */
+  .nav-links a:not(.lang):not([href$="#price"]):not([href$="#free"]){display:none}
   .nav{gap:12px}
   .g3,.g2,.price-grid,.steps,.stats,.foot-grid{grid-template-columns:1fr}
   .two{grid-template-columns:1fr}
