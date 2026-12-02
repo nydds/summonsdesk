@@ -28,6 +28,7 @@ li{margin:.3em 0}
 section{padding:clamp(40px,6vw,76px) 0}
 .section-head{max-width:760px;margin-bottom:28px}
 .section-head p{color:var(--ink-2);margin-bottom:.3em}
+.section-head h1{font-size:clamp(1.35rem,2.6vw,1.9rem);font-weight:800;line-height:1.28;margin:0 0 .5em;letter-spacing:-.01em}
 .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
   text-transform:uppercase;color:var(--teal);margin-bottom:10px}
 .small{font-size:.86rem;color:var(--muted)}
