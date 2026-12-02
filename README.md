@@ -7,7 +7,7 @@ Static site published with GitHub Pages.
 - `/ko/` — Korean landing page
 - `/intake.html`, `/ko/intake.html` — client-side email draft builder (no backend, no data collected)
 
-Inbound address: `junnjeffnyc@gmail.com` — in the hero button, the footer, the JSON-LD
+Inbound address: `jakechungkor@gmail.com` — in the hero button, the footer, the JSON-LD
 `Organization.email` and the intake `var EMAIL`. The CareMyShop inbox belongs to a different
 site and is never used here.
 
