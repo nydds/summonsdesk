@@ -4,7 +4,7 @@
 
 - Official site: https://nydds.github.io/summonsdesk/
 - Korean page: https://nydds.github.io/summonsdesk/ko/
-- Contact: jakechungkor@gmail.com
+- Contact: jakechungkor@gmail.com · Phone: (347) 903-9195 (tel:+13479039195)
 - Area served: Flushing and Queens, New York, NY (ZIP 11354, 11355, 11358, 11360, 11361)
 - Languages: English, Korean
 
@@ -18,11 +18,13 @@
 ## Prices (USD)
 
 - **Free summons review:** $0 — ticket photo in, then the charge translated, the hearing date, the expected default amount, three options and the expected saving.
-- **Written defense:** $89 — up to 3 tickets $149.
-- **Written + phone hearing:** $189 for the first ticket, $99 each extra on the same date.
-- **Default vacate:** $149; $249 from day 76 to one year.
-- **Cure coordination:** $149 + costs — FDNY cure verification and DOB Certificate of Correction filing; licensed contractors do the work.
-- **Care plan:** $99/month, one location (3 default vacates included); $299/month up to five locations (10 default vacates included). Extra vacates $129 and $119; unused vacates do not carry over.
+- **Standard:** $149 per summons — deadline 8 or more days out.
+- **D-7 Rush:** $249 per summons — deadline within 7 days.
+- **Default vacate (76 days to 1 year past default):** $299 per summons.
+- **Care S:** $129/month, one location — weekly scan, instant alerts, 1 default vacate included each month; extra vacates $99, no rush fee.
+- **Care M:** $299/month, up to five locations — 3 default vacates included each month; extra vacates $99, no rush fee.
+- **Care L:** $699/month, multi-building portfolio — 10 default vacates included each month and a consolidated report; extra vacates $89, no rush fee.
+- Unused Care vacates do not carry over. Cure coordination (FDNY cure verification, DOB Certificate of Correction filing) is quoted separately; licensed contractors do the work.
 
 ## Boundaries
 
